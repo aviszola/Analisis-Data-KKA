@@ -2,6 +2,7 @@
 **Mata Pelajaran:** Komputer dan Jaringan / Rekayasa Perangkat Lunak  
 **Kelas:** XI RPL 7 
 **Nama:** Avis Zola Raditya Kurniawan
+
 **Repository:** Analisis-Data-KKA  
 
 ---
